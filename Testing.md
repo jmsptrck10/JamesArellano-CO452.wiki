@@ -41,16 +41,16 @@ Menu Choice | choice = "0" | Error Message | Error Message | and try again
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
-Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="Through The Wire" artist="Kanye West" play count "366574" | Add Song Called | Add Song called | ok
+Add Song | title="After Party" artist="Don Toliver" play count "265530237" | Add Song Called | Add Song called | ok
+Add Song | title="Too Much" artist="Drake" play count "3159527" | Add Song Called | Add Song called | ok
+Add Song | title="Too Comfortable" artist="Future" play count "1827423" | Add Song Called | Add Song called | ok
+Add Song | title="It Was A Good Day" artist="Ice Cube" play count "52637438" | Add Song Called | Add Song called | ok
+Add Song | title="Touch The Sky" artist="Kanye West" play count "449224" | Add Song Called | Add Song called | ok
+Add Song | title="Money Trees" artist="Kendrick Lamar" play count "239606269" | Add Song Called | Add Song called | ok
+Add Song | title="Poetic Justice" artist="Kendrick Lamar" play count "10099" | Add Song Called | Add Song called | ok
+Add Song | title="Freestyle" artist="Lil Baby" play count "41528695" | Add Song Called | Add Song called | ok
+Add Song | title="Jocelyn Flores" artist="XXXTENTACION" play count "1557614471" | Add Song Called | Add Song called | ok
 
 ## Black Box Tests on Remove Song
 Test | Data | Expected Result | Actual Result | Comment
@@ -79,12 +79,10 @@ Print Top Songs | plays = 1000000000 | 3 Songs Printed | 3 Songs Printed | ok
 
 # Evaluation
 These are the  limitations or useful extensions that could be added to the application
-1.	The user can only delete 1 song
-2.	It would be good if the user can print top songs multiple times.
-3.	Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
-4.	It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
-5.	Would be improved by having a GUI
-
+1.	It would be good if the user can print top songs multiple times.
+2.	Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
+3.	It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
+4.	Would be improved by having a GUI
 
 
 
