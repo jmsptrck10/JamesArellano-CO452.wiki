@@ -17,13 +17,13 @@ Print a list of songs over a given number of plays
 ### Main Menu
 ![test1](https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Main%20Menu.png)
 ### Main Menu Print All Songs
-https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Print%20all%20songs%20menu.png
+![test2](https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Print%20all%20songs%20menu.png)
 ### Add Song
-https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Add%20song.png
+![test3](https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Add%20song.png)
 ### Delete Song
-https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Delete%20songs.png
+![test4](https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Delete%20songs.png)
 ### Print Top Songs
-https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Top%20songs.png
+![test5](https://github.com/jmsptrck10/JamesArellano-CO452/blob/main/Friday10/images/Top%20songs.png)
 ## Black Box Tests on Menu Choice
 
 Test | Data | Expected Result | Actual Result | Comment
