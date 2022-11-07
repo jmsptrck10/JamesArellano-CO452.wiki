@@ -79,11 +79,12 @@ Print Top Songs | plays = 1000000000 | 3 Songs Printed | 3 Songs Printed | ok
 
 # Evaluation
 These are the  limitations or useful extensions that could be added to the application
-1.The user can only delete 1 song
-2.Improvement, Extension, or limitation
-3.Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
-4.It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
-5.Would be improved by having a GUI
+1.	The user can only delete 1 song
+2.	Improvement, Extension or limitation
+3.	Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
+4.	It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
+5.	Would be improved by having a GUI
+
 
 
 
