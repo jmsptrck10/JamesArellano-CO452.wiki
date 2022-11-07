@@ -37,10 +37,21 @@ Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
 Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
 Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
 Menu Choice | choice = 5 | Quit App | Quit App | ok
-Menu Choice | choice = 0 | Error Message | Error Message | and try again
-Menu Choice | choice = 6 | Error Message | Error Message | and try again
-Menu Choice | choice = "one" | Error Message | Error Message | and try again
 
 <!--EndFragment-->
+</body>
+</html>
+
+## Black Box Tests on Add Song
+<html>
+<body>
+<!--StartFragment-->
+
+
+
+
+Add Song | title="Title"artist="Artist"plays=99999 | Song added |  
+
+<br class="Apple-interchange-newline"><!--EndFragment-->
 </body>
 </html>
