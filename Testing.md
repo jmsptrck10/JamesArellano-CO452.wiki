@@ -1,7 +1,7 @@
 # CW1 Assessment: Testing by James Patrick Arellano
 
 ## Introduction
-The application will list the details for songs. Each song will contain the title, name of the artist, and play count.
+All of a song's information will be displayed in the app. There will be a title, artist, and a total number of plays for each song.
 
 ##  Main Feature
 
@@ -79,10 +79,10 @@ Print Top Songs | plays = 1000000000 | 3 Songs Printed | 3 Songs Printed | ok
 
 # Evaluation
 These are the  limitations or useful extensions that could be added to the application
-1.	It would be good if the user can print top songs multiple times.
-2.	Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
-3.	It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
-4.	Would be improved by having a GUI
+1.	Would be improved by having a Graphical user interface.
+2.	An extension that is able to print all the songs by play count, sorted in either ascending or descending order.
+3.	Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
+4.	It would be great if the user could print top songs numerous times based on their input of minimum play counts.
 
 
 
