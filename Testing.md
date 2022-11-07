@@ -25,7 +25,6 @@ Print a list of songs over a given number of plays
 ### Print Top Songs
 
 ## Black Box Tests on Menu Choice
-You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and a value that is not a valid integer.
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
@@ -34,4 +33,57 @@ Menu Choice | choice = 2 | Delete Song Called | Delete Song called | ok
 Menu Choice | choice = 3 | Print All Song Called | Print All called | ok
 Menu Choice | choice = 4 | Print Pops Called | Print Pops called | ok
 Menu Choice | choice = 5 | Quit App | Quit App | ok
+Menu Choice | choice = 0 | Error Message | Error Message | and try again
+Menu Choice | choice = 6 | Error Message | Error Message | and try again
+Menu Choice | choice = "0" | Error Message | Error Message | and try again
+
+## Black Box Tests on Add Song
+
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+Add Song | title="" artist="" play count "" | Add Song Called | Add Song called | ok
+
+## Black Box Tests on Remove Song
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Remove Song | No. = 1 | Song 1 removed | Song 1 removed | ok
+Remove Song | No. = 2 | Song 2 removed | Song 2 removed | ok
+Remove Song | No. = 3 | Song 3 removed | Song 3 removed | ok
+Remove Song | No. = 4 | Song 4 removed | Song 4 removed | ok
+Remove Song | No. = 5 | Song 5 removed | Song 5 removed | ok
+Remove Song | No. = 6 | Song 6 removed | Song 6 removed | ok
+Remove Song | No. = 7 | Song 7 removed | Song 7 removed | ok
+Remove Song | No. = 8 | Song 8 removed | Song 8 removed | ok
+Remove Song | No. = 9 | Song 9 removed | Song 9 removed | ok
+Remove Song | No. = 10 | Song 10 removed | Song 10 removed | ok
+
+## Black Box Test on Print Songs
+Test | Data | Expected Result | Actual Result | Comment
+-- | -- | -- | -- | --
+Print All | choice=3 | 10 Songs Printed | 10 Songs Printed | ok
+Print Top Songs | plays = 0 | 10 Songs Printed | 10 Songs Printed | ok
+Print Top Songs | plays = 1 | 10 Songs Printed | 10 Songs Printed | ok
+Print Top Songs | plays = 1000000 | 7 Songs Printed | 7 Songs Printed | ok
+Print Top Songs | plays = 10000000 | 5 Songs Printed | 5 Songs Printed | ok
+Print Top Songs | plays = 1000000000 | 3 Songs Printed | 3 Songs Printed | ok
+Print Top Songs | plays = 1000000000 | 3 Songs Printed | 3 Songs Printed | ok
+
+# Evaluation
+These are the  limitations or useful extensions that could be added to the application
+1.The user can only delete 1 song
+2.Improvement, Extension, or limitation
+3.Have an extension that can alphabetically sort the songs in alphabetical order when printing the song lists.
+4.It would be improved by being able to print all the songs by play count, sorted in ascending or descending order.
+5.Would be improved by having a GUI
+
+
 
