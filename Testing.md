@@ -26,9 +26,6 @@ Print a list of songs over a given number of plays
 
 ## Black Box Tests on Menu Choice
 You need to test all the valid choices in the menu such as 1 to 5 and a values < 1 and > 5, and a value that is not a valid integer.
-<html>
-<body>
-<!--StartFragment-->
 
 Test | Data | Expected Result | Actual Result | Comment
 -- | -- | -- | -- | --
